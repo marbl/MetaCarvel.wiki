@@ -1,0 +1,1 @@
+Based on our experiments, we have found that using different assemblies as inputs generates different scaffolding results. 
